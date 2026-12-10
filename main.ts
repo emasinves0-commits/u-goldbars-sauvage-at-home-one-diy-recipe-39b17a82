@@ -1,11 +1,11 @@
 import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = `Sauvage at Home (original, not Dior's formula)
-Concentrate 10 g: ambroxan crystals 4.60 g; bergamot FCF 2.30 g; lavender 1.60 g; Sichuan pepper 0.50 g; vanilla absolute 10% 0.80 g; star anise 0.20 g. Perfumer's alcohol 40 g (20%). Scale/syringe.
-Architecture: bergamot opens, lavender heart spiced, ambroxan-vanilla base. Ambroxan 46% (9.2% finished): mineral hum, bergamot, lavender radiating. FCF bergamot: sparkle, sun-safe; pepper 5%, anise 2%: lavender fresh-spicy; vanilla softens. Wear: sparkle, lavender 1 h, ambroxan 6 h+.
-Method: warm 5 g alcohol (40°C), stir ambroxan, vanilla clear, add lavender, pepper, anise, bergamot last: concentrate. Macerate 14 days, shake daily; add other 35 g; rest 14 days; chill-filter if cloudy; wait 48 h. Day-7: flat +10 drops bergamot; soapy −0.25 g lavender.
-Safety: check IFRA limits, cut any over. Patch-test elbow 24 h, stop if irritated; gloves. Ethanol flammable: ventilate, no flames/heat, avoid eyes. Store labelled, dark/cool, from children.`;
+const ENTRY = `Sauvage at Home (original, not Dior's formula), 20%
+Concentrate 10 g: ambroxan crystals 4.60 g; bergamot FCF 2.40 g; lavender 1.60 g; Sichuan pepper 0.50 g; vanilla absolute 10% 0.70 g; star anise 0.20 g. Alcohol 96% 40 g. Finished %: ambroxan 9.2, bergamot 4.8, lavender 3.2, pepper 1.0, anise 0.4.
+Smell arc: 0-15 min icy bergamot + pepper tingle; 1 h peppered lavender, anise a whisper; 6 h+ mineral ambroxan hum, vanilla softens it. FCF sun-safe; pepper 5% sparkles, more turns medicinal.
+Method: water bath 40C (no flame), stir ambroxan in 8 g alcohol till no grit (~10 min); vanilla, lavender, pepper, anise, bergamot last. Macerate 14 days, shake daily; add 32 g, rest 14 days; chill-filter if cloudy, wait 48 h. Blotter week 3: flat +10 drops bergamot; soapy -0.25 g lavender; medicinal halve anise.
+Safety: check IFRA, cut any over. Patch-test elbow 24 h, stop if irritated; gloves, ventilate. Flammable: no flames/heat, avoid eyes, never ingest. Store labelled, dark/cool, from children.`;
 
 function validate(text: string): void {
   const chars = [...text].length;
