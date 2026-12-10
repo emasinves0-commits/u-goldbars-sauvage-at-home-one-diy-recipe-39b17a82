@@ -1,11 +1,11 @@
 import { writeFileSync, mkdirSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = `Sauvage at Home, 10 g at 20% (original, from public notes)
-Concentrate 2.00 g: ambroxan 1.09 g; bergamot FCF oil 0.40 g; lavender oil 0.28 g; Sichuan pepper oil 0.07 g; vanilla absolute 10% 0.12 g; star anise oil 0.04 g. Add 8.00 g perfumer's alcohol (96%): 10 g at 20%.
-Balance: ambroxan is 54% of the concentrate, the mineral-woody hum of Sauvage; diluted ambroxan lands near 5%, paler. FCF bergamot sparkles, no sun-sensitised skin. Pepper + anise under 6%: lavender fresh-spicy, never medicinal; vanilla only rounds the base.
-Method: warm alcohol in a 40°C water bath; dissolve ambroxan and vanilla; cool; stir in lavender, pepper, anise, bergamot last. Rest 48 h, dilute, macerate 21 days dark, shake daily week 1. Day 7 blotter: flat opening, +2 drops bergamot; soapy heart, −0.05 g lavender next time.
-Safety: patch-test inner elbow 24 h; stop if irritated. Ethanol flammable: ventilate, no flames/heat, avoid eyes, never ingest. Store labelled dark glass, cool, away from children.`;
+const ENTRY = `Sauvage at Home (original, not Dior's formula)
+Concentrate 10 g: ambroxan crystals 4.60 g; bergamot FCF 2.30 g; lavender 1.60 g; Sichuan pepper 0.50 g; vanilla absolute 10% 0.80 g; star anise 0.20 g. Perfumer's alcohol 40 g (20%). Scale/syringe.
+Architecture: bergamot opens, lavender heart spiced, ambroxan-vanilla base. Ambroxan 46% (9.2% finished): mineral hum, bergamot, lavender radiating. FCF bergamot: sparkle, sun-safe; pepper 5%, anise 2%: lavender fresh-spicy; vanilla softens. Wear: sparkle, lavender 1 h, ambroxan 6 h+.
+Method: warm 5 g alcohol (40°C), stir ambroxan, vanilla clear, add lavender, pepper, anise, bergamot last: concentrate. Macerate 14 days, shake daily; add other 35 g; rest 14 days; chill-filter if cloudy; wait 48 h. Day-7: flat +10 drops bergamot; soapy −0.25 g lavender.
+Safety: check IFRA limits, cut any over. Patch-test elbow 24 h, stop if irritated; gloves. Ethanol flammable: ventilate, no flames/heat, avoid eyes. Store labelled, dark/cool, from children.`;
 
 function validate(text: string): void {
   const chars = [...text].length;
